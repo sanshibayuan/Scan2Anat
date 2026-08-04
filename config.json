@@ -1,0 +1,7 @@
+{
+  "device": "cpu",
+  "smplh_model_path": "models/smplh",
+  "skel_model_path": "models/skel",
+  "preserve_template_topology": true
+}
+
